@@ -1,4 +1,4 @@
-# 🎲 Farkle: Kingdom Dice
+# 🎲 Farkle: Kingdom Come 2
 
 Современная веб-версия классической игры в кости "Зонк" (Farkle).
 
